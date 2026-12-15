@@ -1,4 +1,4 @@
-# Campus Eats
+# CampusEats
 
 **Version:** 1.0 (MVP)
 
@@ -141,6 +141,7 @@ App pages that require login/authorization
 | `/windows/skip` | JWT | Trigger Smart Snooze / skip window | Chronos Engine |
 | `/meals/log` | JWT | Log a meal (manual or contextual auto-log) | Meals & NutriPath |
 | `/admin/menu/items` | Admin | Add menu item | Admin |
+
 **GET**
 | Path | Credentials | Description | Category |
 | --- | --- | --- | --- |
@@ -153,6 +154,7 @@ App pages that require login/authorization
 | `/meals/recommendation` | JWT | Nutrient-aware meal recommendation | Meals & NutriPath |
 | `/meals/today` | JWT | Today's nutrient totals | Meals & NutriPath |
 | `/admin/menu/items` | Admin | List menu items | Admin |
+
 **Other**
 Method | Path | Credentials | Description | Category |
 | --- | --- | --- | --- | --- |
