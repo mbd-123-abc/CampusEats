@@ -8,15 +8,15 @@
 
 ## Table of Contents
 <ul>
-  <li><a href="#What-is-Campus-Eats">What is Campus Eats</a>
-  <li><a href="#Why-use-Campus-Eats"> Why use Campus Eats</a>
+  <li><a href="#What-is-CampusEats">What is CampusEats</a>
+  <li><a href="#Why-use-CampusEats"> Why use CampusEats</a>
   <li><a href="#The-Brain">The Brain</a>
   <li><a href="#User-Scenarios">User Scenarios</a>
 </ul>
 
 ---
 
-## What is Campus Eats 
+## What is CampusEats 
 
 ### Motivation
 
@@ -28,7 +28,7 @@ Born (and currently available only) at the University of Washington, `CampusEats
 
 ---
 
-## Why use Campus Eats
+## Why use CampusEats
 
 ### Features
 
