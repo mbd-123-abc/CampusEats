@@ -1,4 +1,4 @@
-# Campus Eats
+# CampusEats
 
 **Version:** 1.0 (MVP)
 
