@@ -179,7 +179,7 @@ External API's
 - **Chronos Engine** - backend scheduling module (backend/app/chronos/) that parses synced Google Calendar events to detect GOLDEN and MICRO eating windows and handle schedule recalculations.
 - **NutriPath** - scoring and filtering module (backend/app/nutripath/) that calculates daily deficits, applies dietary filters, and evaluates bioavailability enhancers or inhibitors.
 - **TransitLocator** - spatial routing logic that interfaces with Google Maps to calculate detour minutes and verify a venue is reachable within the active time window.
-- **NotificationScheduler - service responsible for queuing Firebase Cloud Messaging (FCM) push alerts for 30-minute pre-flight briefings, window closures, and evening catch-ups.
+- **NotificationScheduler** - service responsible for queuing Firebase Cloud Messaging (FCM) push alerts for 30-minute pre-flight briefings, window closures, and evening catch-ups.
 - **Golden Window** - a time gap detected by Chronos that is long enough for a seated meal, optimized for up to 3 occurrences a day.
 - **Micro Window** - a shorter time gap detected by Chronos, optimized for grabbing a snack on the way to the next class block.
 
